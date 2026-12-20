@@ -1,7 +1,7 @@
 # Simulator Cache XOR-Rehash (Project Akhir OAK, Informatika UNIB)
 
 Simulator model cache memory dalam Python (tanpa dependensi luar, Python 3.8+).
-Semua waktu dalam SIKLUS MODEL, bukan waktu fisik.
+Semua waktu dalam SIKLUS MODEL, bukan waktu fisik. 
 
 ## Isi
 | Berkas | Fungsi |
