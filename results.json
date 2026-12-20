@@ -1,0 +1,820 @@
+{
+ "config": {
+  "size": 4096,
+  "block": 32,
+  "miss_penalty": 20.0,
+  "hit_time": 1.0,
+  "second_probe": 1.0,
+  "assoc_hit_time": 1.2
+ },
+ "main": {
+  "W1 Sekuensial": {
+   "Baseline DM-mod": {
+    "accesses": 16384,
+    "hits": 14336,
+    "misses": 2048,
+    "hit_rate": 87.5,
+    "amat": 3.5,
+    "second_hits": 0,
+    "second_probes": 0
+   },
+   "2-way LRU": {
+    "accesses": 16384,
+    "hits": 14336,
+    "misses": 2048,
+    "hit_rate": 87.5,
+    "amat": 3.7,
+    "second_hits": 0,
+    "second_probes": 0
+   },
+   "2-way FIFO": {
+    "accesses": 16384,
+    "hits": 14336,
+    "misses": 2048,
+    "hit_rate": 87.5,
+    "amat": 3.7,
+    "second_hits": 0,
+    "second_probes": 0
+   },
+   "XOR-index (DM)": {
+    "accesses": 16384,
+    "hits": 14336,
+    "misses": 2048,
+    "hit_rate": 87.5,
+    "amat": 3.5,
+    "second_hits": 0,
+    "second_probes": 0
+   },
+   "Column-assoc (mod)": {
+    "accesses": 16384,
+    "hits": 14336,
+    "misses": 2048,
+    "hit_rate": 87.5,
+    "amat": 3.566,
+    "second_hits": 0,
+    "second_probes": 1088
+   },
+   "XOR-Rehash v1": {
+    "accesses": 16384,
+    "hits": 14592,
+    "misses": 1792,
+    "hit_rate": 89.06,
+    "amat": 3.297,
+    "second_hits": 0,
+    "second_probes": 1792
+   },
+   "XOR-Rehash v2 (usulan)": {
+    "accesses": 16384,
+    "hits": 14336,
+    "misses": 2048,
+    "hit_rate": 87.5,
+    "amat": 3.566,
+    "second_hits": 0,
+    "second_probes": 1088
+   }
+  },
+  "W2 Acak": {
+   "Baseline DM-mod": {
+    "accesses": 20000,
+    "hits": 13319,
+    "misses": 6681,
+    "hit_rate": 66.59,
+    "amat": 7.681,
+    "second_hits": 0,
+    "second_probes": 0
+   },
+   "2-way LRU": {
+    "accesses": 20000,
+    "hits": 13273,
+    "misses": 6727,
+    "hit_rate": 66.36,
+    "amat": 7.927,
+    "second_hits": 0,
+    "second_probes": 0
+   },
+   "2-way FIFO": {
+    "accesses": 20000,
+    "hits": 13270,
+    "misses": 6730,
+    "hit_rate": 66.35,
+    "amat": 7.93,
+    "second_hits": 0,
+    "second_probes": 0
+   },
+   "XOR-index (DM)": {
+    "accesses": 20000,
+    "hits": 13260,
+    "misses": 6740,
+    "hit_rate": 66.3,
+    "amat": 7.74,
+    "second_hits": 0,
+    "second_probes": 0
+   },
+   "Column-assoc (mod)": {
+    "accesses": 20000,
+    "hits": 13242,
+    "misses": 6758,
+    "hit_rate": 66.21,
+    "amat": 8.091,
+    "second_hits": 3215,
+    "second_probes": 6657
+   },
+   "XOR-Rehash v1": {
+    "accesses": 20000,
+    "hits": 13247,
+    "misses": 6753,
+    "hit_rate": 66.23,
+    "amat": 8.252,
+    "second_hits": 3218,
+    "second_probes": 9971
+   },
+   "XOR-Rehash v2 (usulan)": {
+    "accesses": 20000,
+    "hits": 13211,
+    "misses": 6789,
+    "hit_rate": 66.05,
+    "amat": 8.125,
+    "second_hits": 3255,
+    "second_probes": 6712
+   }
+  },
+  "W3 Matriks kolom": {
+   "Baseline DM-mod": {
+    "accesses": 10240,
+    "hits": 0,
+    "misses": 10240,
+    "hit_rate": 0.0,
+    "amat": 21.0,
+    "second_hits": 0,
+    "second_probes": 0
+   },
+   "2-way LRU": {
+    "accesses": 10240,
+    "hits": 0,
+    "misses": 10240,
+    "hit_rate": 0.0,
+    "amat": 21.2,
+    "second_hits": 0,
+    "second_probes": 0
+   },
+   "2-way FIFO": {
+    "accesses": 10240,
+    "hits": 0,
+    "misses": 10240,
+    "hit_rate": 0.0,
+    "amat": 21.2,
+    "second_hits": 0,
+    "second_probes": 0
+   },
+   "XOR-index (DM)": {
+    "accesses": 10240,
+    "hits": 8960,
+    "misses": 1280,
+    "hit_rate": 87.5,
+    "amat": 3.5,
+    "second_hits": 0,
+    "second_probes": 0
+   },
+   "Column-assoc (mod)": {
+    "accesses": 10240,
+    "hits": 0,
+    "misses": 10240,
+    "hit_rate": 0.0,
+    "amat": 21.501,
+    "second_hits": 0,
+    "second_probes": 5128
+   },
+   "XOR-Rehash v1": {
+    "accesses": 10240,
+    "hits": 1520,
+    "misses": 8720,
+    "hit_rate": 14.84,
+    "amat": 18.883,
+    "second_hits": 0,
+    "second_probes": 8720
+   },
+   "XOR-Rehash v2 (usulan)": {
+    "accesses": 10240,
+    "hits": 8960,
+    "misses": 1280,
+    "hit_rate": 87.5,
+    "amat": 3.564,
+    "second_hits": 0,
+    "second_probes": 656
+   }
+  },
+  "W4 Penjumlahan vektor": {
+   "Baseline DM-mod": {
+    "accesses": 12288,
+    "hits": 0,
+    "misses": 12288,
+    "hit_rate": 0.0,
+    "amat": 21.0,
+    "second_hits": 0,
+    "second_probes": 0
+   },
+   "2-way LRU": {
+    "accesses": 12288,
+    "hits": 0,
+    "misses": 12288,
+    "hit_rate": 0.0,
+    "amat": 21.2,
+    "second_hits": 0,
+    "second_probes": 0
+   },
+   "2-way FIFO": {
+    "accesses": 12288,
+    "hits": 0,
+    "misses": 12288,
+    "hit_rate": 0.0,
+    "amat": 21.2,
+    "second_hits": 0,
+    "second_probes": 0
+   },
+   "XOR-index (DM)": {
+    "accesses": 12288,
+    "hits": 10752,
+    "misses": 1536,
+    "hit_rate": 87.5,
+    "amat": 3.5,
+    "second_hits": 0,
+    "second_probes": 0
+   },
+   "Column-assoc (mod)": {
+    "accesses": 12288,
+    "hits": 0,
+    "misses": 12288,
+    "hit_rate": 0.0,
+    "amat": 21.964,
+    "second_hits": 0,
+    "second_probes": 11840
+   },
+   "XOR-Rehash v1": {
+    "accesses": 12288,
+    "hits": 10752,
+    "misses": 1536,
+    "hit_rate": 87.5,
+    "amat": 3.625,
+    "second_hits": 0,
+    "second_probes": 1536
+   },
+   "XOR-Rehash v2 (usulan)": {
+    "accesses": 12288,
+    "hits": 10752,
+    "misses": 1536,
+    "hit_rate": 87.5,
+    "amat": 3.589,
+    "second_hits": 0,
+    "second_probes": 1088
+   }
+  },
+  "W5 Dua array jauh (uji tekan XOR)": {
+   "Baseline DM-mod": {
+    "accesses": 8192,
+    "hits": 0,
+    "misses": 8192,
+    "hit_rate": 0.0,
+    "amat": 21.0,
+    "second_hits": 0,
+    "second_probes": 0
+   },
+   "2-way LRU": {
+    "accesses": 8192,
+    "hits": 7168,
+    "misses": 1024,
+    "hit_rate": 87.5,
+    "amat": 3.7,
+    "second_hits": 0,
+    "second_probes": 0
+   },
+   "2-way FIFO": {
+    "accesses": 8192,
+    "hits": 7168,
+    "misses": 1024,
+    "hit_rate": 87.5,
+    "amat": 3.7,
+    "second_hits": 0,
+    "second_probes": 0
+   },
+   "XOR-index (DM)": {
+    "accesses": 8192,
+    "hits": 0,
+    "misses": 8192,
+    "hit_rate": 0.0,
+    "amat": 21.0,
+    "second_hits": 0,
+    "second_probes": 0
+   },
+   "Column-assoc (mod)": {
+    "accesses": 8192,
+    "hits": 7168,
+    "misses": 1024,
+    "hit_rate": 87.5,
+    "amat": 4.445,
+    "second_hits": 7168,
+    "second_probes": 7744
+   },
+   "XOR-Rehash v1": {
+    "accesses": 8192,
+    "hits": 7168,
+    "misses": 1024,
+    "hit_rate": 87.5,
+    "amat": 4.5,
+    "second_hits": 7168,
+    "second_probes": 8192
+   },
+   "XOR-Rehash v2 (usulan)": {
+    "accesses": 8192,
+    "hits": 7168,
+    "misses": 1024,
+    "hit_rate": 87.5,
+    "amat": 4.445,
+    "second_hits": 7168,
+    "second_probes": 7744
+   }
+  }
+ },
+ "sens": {
+  "assoc_hit=1.0,miss_pen=10": {
+   "W1 Sekuensial": {
+    "Baseline DM-mod": 2.25,
+    "2-way LRU": 2.25,
+    "2-way FIFO": 2.25,
+    "XOR-index (DM)": 2.25,
+    "Column-assoc (mod)": 2.316,
+    "XOR-Rehash v1": 2.203,
+    "XOR-Rehash v2 (usulan)": 2.316
+   },
+   "W2 Acak": {
+    "Baseline DM-mod": 4.34,
+    "2-way LRU": 4.364,
+    "2-way FIFO": 4.365,
+    "XOR-index (DM)": 4.37,
+    "Column-assoc (mod)": 4.712,
+    "XOR-Rehash v1": 4.875,
+    "XOR-Rehash v2 (usulan)": 4.73
+   },
+   "W3 Matriks kolom": {
+    "Baseline DM-mod": 11.0,
+    "2-way LRU": 11.0,
+    "2-way FIFO": 11.0,
+    "XOR-index (DM)": 2.25,
+    "Column-assoc (mod)": 11.501,
+    "XOR-Rehash v1": 10.367,
+    "XOR-Rehash v2 (usulan)": 2.314
+   },
+   "W4 Penjumlahan vektor": {
+    "Baseline DM-mod": 11.0,
+    "2-way LRU": 11.0,
+    "2-way FIFO": 11.0,
+    "XOR-index (DM)": 2.25,
+    "Column-assoc (mod)": 11.964,
+    "XOR-Rehash v1": 2.375,
+    "XOR-Rehash v2 (usulan)": 2.339
+   },
+   "W5 Dua array jauh (uji tekan XOR)": {
+    "Baseline DM-mod": 11.0,
+    "2-way LRU": 2.25,
+    "2-way FIFO": 2.25,
+    "XOR-index (DM)": 11.0,
+    "Column-assoc (mod)": 3.195,
+    "XOR-Rehash v1": 3.25,
+    "XOR-Rehash v2 (usulan)": 3.195
+   }
+  },
+  "assoc_hit=1.0,miss_pen=20": {
+   "W1 Sekuensial": {
+    "Baseline DM-mod": 3.5,
+    "2-way LRU": 3.5,
+    "2-way FIFO": 3.5,
+    "XOR-index (DM)": 3.5,
+    "Column-assoc (mod)": 3.566,
+    "XOR-Rehash v1": 3.297,
+    "XOR-Rehash v2 (usulan)": 3.566
+   },
+   "W2 Acak": {
+    "Baseline DM-mod": 7.681,
+    "2-way LRU": 7.727,
+    "2-way FIFO": 7.73,
+    "XOR-index (DM)": 7.74,
+    "Column-assoc (mod)": 8.091,
+    "XOR-Rehash v1": 8.252,
+    "XOR-Rehash v2 (usulan)": 8.125
+   },
+   "W3 Matriks kolom": {
+    "Baseline DM-mod": 21.0,
+    "2-way LRU": 21.0,
+    "2-way FIFO": 21.0,
+    "XOR-index (DM)": 3.5,
+    "Column-assoc (mod)": 21.501,
+    "XOR-Rehash v1": 18.883,
+    "XOR-Rehash v2 (usulan)": 3.564
+   },
+   "W4 Penjumlahan vektor": {
+    "Baseline DM-mod": 21.0,
+    "2-way LRU": 21.0,
+    "2-way FIFO": 21.0,
+    "XOR-index (DM)": 3.5,
+    "Column-assoc (mod)": 21.964,
+    "XOR-Rehash v1": 3.625,
+    "XOR-Rehash v2 (usulan)": 3.589
+   },
+   "W5 Dua array jauh (uji tekan XOR)": {
+    "Baseline DM-mod": 21.0,
+    "2-way LRU": 3.5,
+    "2-way FIFO": 3.5,
+    "XOR-index (DM)": 21.0,
+    "Column-assoc (mod)": 4.445,
+    "XOR-Rehash v1": 4.5,
+    "XOR-Rehash v2 (usulan)": 4.445
+   }
+  },
+  "assoc_hit=1.0,miss_pen=50": {
+   "W1 Sekuensial": {
+    "Baseline DM-mod": 7.25,
+    "2-way LRU": 7.25,
+    "2-way FIFO": 7.25,
+    "XOR-index (DM)": 7.25,
+    "Column-assoc (mod)": 7.316,
+    "XOR-Rehash v1": 6.578,
+    "XOR-Rehash v2 (usulan)": 7.316
+   },
+   "W2 Acak": {
+    "Baseline DM-mod": 17.703,
+    "2-way LRU": 17.817,
+    "2-way FIFO": 17.825,
+    "XOR-index (DM)": 17.85,
+    "Column-assoc (mod)": 18.228,
+    "XOR-Rehash v1": 18.381,
+    "XOR-Rehash v2 (usulan)": 18.308
+   },
+   "W3 Matriks kolom": {
+    "Baseline DM-mod": 51.0,
+    "2-way LRU": 51.0,
+    "2-way FIFO": 51.0,
+    "XOR-index (DM)": 7.25,
+    "Column-assoc (mod)": 51.501,
+    "XOR-Rehash v1": 44.43,
+    "XOR-Rehash v2 (usulan)": 7.314
+   },
+   "W4 Penjumlahan vektor": {
+    "Baseline DM-mod": 51.0,
+    "2-way LRU": 51.0,
+    "2-way FIFO": 51.0,
+    "XOR-index (DM)": 7.25,
+    "Column-assoc (mod)": 51.964,
+    "XOR-Rehash v1": 7.375,
+    "XOR-Rehash v2 (usulan)": 7.339
+   },
+   "W5 Dua array jauh (uji tekan XOR)": {
+    "Baseline DM-mod": 51.0,
+    "2-way LRU": 7.25,
+    "2-way FIFO": 7.25,
+    "XOR-index (DM)": 51.0,
+    "Column-assoc (mod)": 8.195,
+    "XOR-Rehash v1": 8.25,
+    "XOR-Rehash v2 (usulan)": 8.195
+   }
+  },
+  "assoc_hit=1.2,miss_pen=10": {
+   "W1 Sekuensial": {
+    "Baseline DM-mod": 2.25,
+    "2-way LRU": 2.45,
+    "2-way FIFO": 2.45,
+    "XOR-index (DM)": 2.25,
+    "Column-assoc (mod)": 2.316,
+    "XOR-Rehash v1": 2.203,
+    "XOR-Rehash v2 (usulan)": 2.316
+   },
+   "W2 Acak": {
+    "Baseline DM-mod": 4.34,
+    "2-way LRU": 4.563,
+    "2-way FIFO": 4.565,
+    "XOR-index (DM)": 4.37,
+    "Column-assoc (mod)": 4.712,
+    "XOR-Rehash v1": 4.875,
+    "XOR-Rehash v2 (usulan)": 4.73
+   },
+   "W3 Matriks kolom": {
+    "Baseline DM-mod": 11.0,
+    "2-way LRU": 11.2,
+    "2-way FIFO": 11.2,
+    "XOR-index (DM)": 2.25,
+    "Column-assoc (mod)": 11.501,
+    "XOR-Rehash v1": 10.367,
+    "XOR-Rehash v2 (usulan)": 2.314
+   },
+   "W4 Penjumlahan vektor": {
+    "Baseline DM-mod": 11.0,
+    "2-way LRU": 11.2,
+    "2-way FIFO": 11.2,
+    "XOR-index (DM)": 2.25,
+    "Column-assoc (mod)": 11.964,
+    "XOR-Rehash v1": 2.375,
+    "XOR-Rehash v2 (usulan)": 2.339
+   },
+   "W5 Dua array jauh (uji tekan XOR)": {
+    "Baseline DM-mod": 11.0,
+    "2-way LRU": 2.45,
+    "2-way FIFO": 2.45,
+    "XOR-index (DM)": 11.0,
+    "Column-assoc (mod)": 3.195,
+    "XOR-Rehash v1": 3.25,
+    "XOR-Rehash v2 (usulan)": 3.195
+   }
+  },
+  "assoc_hit=1.2,miss_pen=20": {
+   "W1 Sekuensial": {
+    "Baseline DM-mod": 3.5,
+    "2-way LRU": 3.7,
+    "2-way FIFO": 3.7,
+    "XOR-index (DM)": 3.5,
+    "Column-assoc (mod)": 3.566,
+    "XOR-Rehash v1": 3.297,
+    "XOR-Rehash v2 (usulan)": 3.566
+   },
+   "W2 Acak": {
+    "Baseline DM-mod": 7.681,
+    "2-way LRU": 7.927,
+    "2-way FIFO": 7.93,
+    "XOR-index (DM)": 7.74,
+    "Column-assoc (mod)": 8.091,
+    "XOR-Rehash v1": 8.252,
+    "XOR-Rehash v2 (usulan)": 8.125
+   },
+   "W3 Matriks kolom": {
+    "Baseline DM-mod": 21.0,
+    "2-way LRU": 21.2,
+    "2-way FIFO": 21.2,
+    "XOR-index (DM)": 3.5,
+    "Column-assoc (mod)": 21.501,
+    "XOR-Rehash v1": 18.883,
+    "XOR-Rehash v2 (usulan)": 3.564
+   },
+   "W4 Penjumlahan vektor": {
+    "Baseline DM-mod": 21.0,
+    "2-way LRU": 21.2,
+    "2-way FIFO": 21.2,
+    "XOR-index (DM)": 3.5,
+    "Column-assoc (mod)": 21.964,
+    "XOR-Rehash v1": 3.625,
+    "XOR-Rehash v2 (usulan)": 3.589
+   },
+   "W5 Dua array jauh (uji tekan XOR)": {
+    "Baseline DM-mod": 21.0,
+    "2-way LRU": 3.7,
+    "2-way FIFO": 3.7,
+    "XOR-index (DM)": 21.0,
+    "Column-assoc (mod)": 4.445,
+    "XOR-Rehash v1": 4.5,
+    "XOR-Rehash v2 (usulan)": 4.445
+   }
+  },
+  "assoc_hit=1.2,miss_pen=50": {
+   "W1 Sekuensial": {
+    "Baseline DM-mod": 7.25,
+    "2-way LRU": 7.45,
+    "2-way FIFO": 7.45,
+    "XOR-index (DM)": 7.25,
+    "Column-assoc (mod)": 7.316,
+    "XOR-Rehash v1": 6.578,
+    "XOR-Rehash v2 (usulan)": 7.316
+   },
+   "W2 Acak": {
+    "Baseline DM-mod": 17.703,
+    "2-way LRU": 18.018,
+    "2-way FIFO": 18.025,
+    "XOR-index (DM)": 17.85,
+    "Column-assoc (mod)": 18.228,
+    "XOR-Rehash v1": 18.381,
+    "XOR-Rehash v2 (usulan)": 18.308
+   },
+   "W3 Matriks kolom": {
+    "Baseline DM-mod": 51.0,
+    "2-way LRU": 51.2,
+    "2-way FIFO": 51.2,
+    "XOR-index (DM)": 7.25,
+    "Column-assoc (mod)": 51.501,
+    "XOR-Rehash v1": 44.43,
+    "XOR-Rehash v2 (usulan)": 7.314
+   },
+   "W4 Penjumlahan vektor": {
+    "Baseline DM-mod": 51.0,
+    "2-way LRU": 51.2,
+    "2-way FIFO": 51.2,
+    "XOR-index (DM)": 7.25,
+    "Column-assoc (mod)": 51.964,
+    "XOR-Rehash v1": 7.375,
+    "XOR-Rehash v2 (usulan)": 7.339
+   },
+   "W5 Dua array jauh (uji tekan XOR)": {
+    "Baseline DM-mod": 51.0,
+    "2-way LRU": 7.45,
+    "2-way FIFO": 7.45,
+    "XOR-index (DM)": 51.0,
+    "Column-assoc (mod)": 8.195,
+    "XOR-Rehash v1": 8.25,
+    "XOR-Rehash v2 (usulan)": 8.195
+   }
+  },
+  "assoc_hit=1.5,miss_pen=10": {
+   "W1 Sekuensial": {
+    "Baseline DM-mod": 2.25,
+    "2-way LRU": 2.75,
+    "2-way FIFO": 2.75,
+    "XOR-index (DM)": 2.25,
+    "Column-assoc (mod)": 2.316,
+    "XOR-Rehash v1": 2.203,
+    "XOR-Rehash v2 (usulan)": 2.316
+   },
+   "W2 Acak": {
+    "Baseline DM-mod": 4.34,
+    "2-way LRU": 4.864,
+    "2-way FIFO": 4.865,
+    "XOR-index (DM)": 4.37,
+    "Column-assoc (mod)": 4.712,
+    "XOR-Rehash v1": 4.875,
+    "XOR-Rehash v2 (usulan)": 4.73
+   },
+   "W3 Matriks kolom": {
+    "Baseline DM-mod": 11.0,
+    "2-way LRU": 11.5,
+    "2-way FIFO": 11.5,
+    "XOR-index (DM)": 2.25,
+    "Column-assoc (mod)": 11.501,
+    "XOR-Rehash v1": 10.367,
+    "XOR-Rehash v2 (usulan)": 2.314
+   },
+   "W4 Penjumlahan vektor": {
+    "Baseline DM-mod": 11.0,
+    "2-way LRU": 11.5,
+    "2-way FIFO": 11.5,
+    "XOR-index (DM)": 2.25,
+    "Column-assoc (mod)": 11.964,
+    "XOR-Rehash v1": 2.375,
+    "XOR-Rehash v2 (usulan)": 2.339
+   },
+   "W5 Dua array jauh (uji tekan XOR)": {
+    "Baseline DM-mod": 11.0,
+    "2-way LRU": 2.75,
+    "2-way FIFO": 2.75,
+    "XOR-index (DM)": 11.0,
+    "Column-assoc (mod)": 3.195,
+    "XOR-Rehash v1": 3.25,
+    "XOR-Rehash v2 (usulan)": 3.195
+   }
+  },
+  "assoc_hit=1.5,miss_pen=20": {
+   "W1 Sekuensial": {
+    "Baseline DM-mod": 3.5,
+    "2-way LRU": 4.0,
+    "2-way FIFO": 4.0,
+    "XOR-index (DM)": 3.5,
+    "Column-assoc (mod)": 3.566,
+    "XOR-Rehash v1": 3.297,
+    "XOR-Rehash v2 (usulan)": 3.566
+   },
+   "W2 Acak": {
+    "Baseline DM-mod": 7.681,
+    "2-way LRU": 8.227,
+    "2-way FIFO": 8.23,
+    "XOR-index (DM)": 7.74,
+    "Column-assoc (mod)": 8.091,
+    "XOR-Rehash v1": 8.252,
+    "XOR-Rehash v2 (usulan)": 8.125
+   },
+   "W3 Matriks kolom": {
+    "Baseline DM-mod": 21.0,
+    "2-way LRU": 21.5,
+    "2-way FIFO": 21.5,
+    "XOR-index (DM)": 3.5,
+    "Column-assoc (mod)": 21.501,
+    "XOR-Rehash v1": 18.883,
+    "XOR-Rehash v2 (usulan)": 3.564
+   },
+   "W4 Penjumlahan vektor": {
+    "Baseline DM-mod": 21.0,
+    "2-way LRU": 21.5,
+    "2-way FIFO": 21.5,
+    "XOR-index (DM)": 3.5,
+    "Column-assoc (mod)": 21.964,
+    "XOR-Rehash v1": 3.625,
+    "XOR-Rehash v2 (usulan)": 3.589
+   },
+   "W5 Dua array jauh (uji tekan XOR)": {
+    "Baseline DM-mod": 21.0,
+    "2-way LRU": 4.0,
+    "2-way FIFO": 4.0,
+    "XOR-index (DM)": 21.0,
+    "Column-assoc (mod)": 4.445,
+    "XOR-Rehash v1": 4.5,
+    "XOR-Rehash v2 (usulan)": 4.445
+   }
+  },
+  "assoc_hit=1.5,miss_pen=50": {
+   "W1 Sekuensial": {
+    "Baseline DM-mod": 7.25,
+    "2-way LRU": 7.75,
+    "2-way FIFO": 7.75,
+    "XOR-index (DM)": 7.25,
+    "Column-assoc (mod)": 7.316,
+    "XOR-Rehash v1": 6.578,
+    "XOR-Rehash v2 (usulan)": 7.316
+   },
+   "W2 Acak": {
+    "Baseline DM-mod": 17.703,
+    "2-way LRU": 18.317,
+    "2-way FIFO": 18.325,
+    "XOR-index (DM)": 17.85,
+    "Column-assoc (mod)": 18.228,
+    "XOR-Rehash v1": 18.381,
+    "XOR-Rehash v2 (usulan)": 18.308
+   },
+   "W3 Matriks kolom": {
+    "Baseline DM-mod": 51.0,
+    "2-way LRU": 51.5,
+    "2-way FIFO": 51.5,
+    "XOR-index (DM)": 7.25,
+    "Column-assoc (mod)": 51.501,
+    "XOR-Rehash v1": 44.43,
+    "XOR-Rehash v2 (usulan)": 7.314
+   },
+   "W4 Penjumlahan vektor": {
+    "Baseline DM-mod": 51.0,
+    "2-way LRU": 51.5,
+    "2-way FIFO": 51.5,
+    "XOR-index (DM)": 7.25,
+    "Column-assoc (mod)": 51.964,
+    "XOR-Rehash v1": 7.375,
+    "XOR-Rehash v2 (usulan)": 7.339
+   },
+   "W5 Dua array jauh (uji tekan XOR)": {
+    "Baseline DM-mod": 51.0,
+    "2-way LRU": 7.75,
+    "2-way FIFO": 7.75,
+    "XOR-index (DM)": 51.0,
+    "Column-assoc (mod)": 8.195,
+    "XOR-Rehash v1": 8.25,
+    "XOR-Rehash v2 (usulan)": 8.195
+   }
+  }
+ },
+ "cost": {
+  "DM-mod": {
+   "tag_bits": 20,
+   "comparators": 1,
+   "comparator_bits": 20,
+   "tag_store_bits": 2688,
+   "extra_state_bits": 0,
+   "xor_gates": 0
+  },
+  "2way-LRU": {
+   "tag_bits": 21,
+   "comparators": 2,
+   "comparator_bits": 42,
+   "tag_store_bits": 2816,
+   "extra_state_bits": 64,
+   "xor_gates": 0
+  },
+  "2way-FIFO": {
+   "tag_bits": 21,
+   "comparators": 2,
+   "comparator_bits": 42,
+   "tag_store_bits": 2816,
+   "extra_state_bits": 64,
+   "xor_gates": 0
+  },
+  "DM-xor": {
+   "tag_bits": 20,
+   "comparators": 1,
+   "comparator_bits": 20,
+   "tag_store_bits": 2688,
+   "extra_state_bits": 0,
+   "xor_gates": 7
+  },
+  "ColAssoc-mod": {
+   "tag_bits": 20,
+   "comparators": 1,
+   "comparator_bits": 20,
+   "tag_store_bits": 2688,
+   "extra_state_bits": 128,
+   "xor_gates": 0
+  },
+  "XOR-Rehash-v1": {
+   "tag_bits": 20,
+   "comparators": 1,
+   "comparator_bits": 20,
+   "tag_store_bits": 2688,
+   "extra_state_bits": 128,
+   "xor_gates": 7
+  },
+  "XOR-Rehash-v2": {
+   "tag_bits": 20,
+   "comparators": 1,
+   "comparator_bits": 20,
+   "tag_store_bits": 2688,
+   "extra_state_bits": 128,
+   "xor_gates": 7
+  }
+ }
+}
